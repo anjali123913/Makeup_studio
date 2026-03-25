@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* --- CSS Variables for Easy Theme Change --- */
+:root {
+    --primary-color: #E5CFCF; /* Soft Blush Pink */
+    --secondary-color: #2C3E50; /* Deep Navy Charcoal */
+    --accent-color: #FFFFFF; /* Pure White */
+    --text-color: #333333;
+    --light-bg: #F9F9F9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    line-height: 1.7;
+    background-color: #fff;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* --- Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2rem;
+    color: var(--secondary-color);
+}
+
+.logo span { color: var(--primary-color); }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li { margin-left: 35px; }
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-weight: 500;
+    font-size: 1rem;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover { color: var(--primary-color); }
+
+/* --- Hero Section --- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, var(--light-bg) 0%, #fff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 40px;
+    background: var(--secondary-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    border: 2px solid var(--secondary-color);
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--secondary-color);
+}
+
+/* --- Global Section Styles --- */
+section { padding: 100px 10%; }
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 70px;
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 15px auto 0 auto;
+}
+
+/* --- Services --- */
+.services { background-color: var(--light-bg); }
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.service-box {
+    text-align: center;
+    padding: 50px 30px;
+    background: #fff;
+    border-radius: 10px;
+    transition: 0.4s ease;
+    border: 1px solid #eee;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+    border-color: var(--primary-color);
+}
+
+.service-box i { font-size: 3.5rem; color: var(--primary-color); margin-bottom: 25px; }
+.service-box h3 { font-size: 1.5rem; margin-bottom: 15px; color: var(--secondary-color); }
+
+/* --- About --- */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text h2 { font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 20px; }
+.about-text p { font-size: 1.1rem; color: #555; margin-bottom: 20px; }
+
+.about-img img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0 var(--primary-color);
+}
+
+/* --- Contact --- */
+.contact { background-color: var(--secondary-color); color: #fff; }
+.contact .section-title { color: #fff; }
+
+.contact-wrapper {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.contact-info, .contact-form { flex: 1; min-width: 300px; }
+
+.contact-info h3 { font-size: 1.8rem; margin-bottom: 30px; color: var(--primary-color); }
+.contact-info p { margin-bottom: 20px; font-size: 1.1rem; display: flex; align-items: center; }
+.contact-info i { margin-right: 15px; color: var(--primary-color); }
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 25px;
+    background: #25d366;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.whatsapp-btn i { margin-right: 10px; color: #fff; }
+.whatsapp-btn:hover { background: #20b358; }
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: rgba(255,255,255,0.6); }
+
+.contact-form button { width: 100%; border: none; background: var(--primary-color); color: var(--secondary-color); }
+.contact-form button:hover { background: #fff; color: var(--secondary-color); }
+
+/* --- Footer --- */
+footer { text-align: center; padding: 30px; background: #233141; color: rgba(255,255,255,0.7); border-top: 1px solid rgba(255,255,255,0.1); }
+
+/* --- Responsive Menu --- */
+.burger { display: none; cursor: pointer; font-size: 1.8rem; color: var(--secondary-color); }
+
+@media (max-width: 1024px) {
+    .hero h1 { font-size: 3rem; }
+}
+
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .burger { display: block; }
+    .about-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2.5rem; }
+    section { padding: 80px 5%; }
+}
+
+.contact-right {
+    flex: 1.5; /* Form ko thoda bada dikhane ke liye */
+    min-width: 300px;
+}
+
+.why-choose-us li {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+.why-choose-us i {
+    margin-right: 10px;
+}
